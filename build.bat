@@ -1,0 +1,1 @@
+nasm -f bin src/stage1.s -o bin/boot.bin
