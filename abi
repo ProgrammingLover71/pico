@@ -1,0 +1,3 @@
+Pico calling convention (16-bit):
+    - Callee-saved: ax, cx, dx
+    - Caller-saved: si, di, bx
